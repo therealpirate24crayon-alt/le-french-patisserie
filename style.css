@@ -326,9 +326,9 @@ img {
 .footer-map-bg {
     position: absolute;
     inset: 0;
-    background-image: 
-        radial-gradient(circle at center, rgba(255,255,255,0.05) 1px, transparent 1px);
-    background-size: 20px 20px;
+    background-image: url('dark_map_bg.png');
+    background-size: cover;
+    background-position: center;
     opacity: 0.3;
 }
 
